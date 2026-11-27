@@ -530,7 +530,7 @@ As soon as you have your first badge (Boulderbadge) from Pewter City, there is a
 - Sandshrew and Sandslash are Ground/Normal (stronger slash damage!)
 - Ponyta and Rapidash are now Fire/Normal 
 - Goldeen and Seaking are now Water/Normal
-- Bellsprout/Weepinbell/Victreebel are Grass/Fire
+- Bellsprout/Weepinbell/Victreebel are Grass/Dragon
 - Bulbasaur/Ivysaur/Venusaur are Grass/Rock
 - Charmander/Charmeleon/Charizard are Fire/Dragon
 - Squirtle/Wartortle/Blastoise are Water/Ground
