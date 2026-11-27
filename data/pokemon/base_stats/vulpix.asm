@@ -3,7 +3,7 @@
 	db  38,  41,  40,  65,  65
 	;   hp  atk  def  spd  spc
 
-	db FIRE, FIRE ; type
+	db FIRE, GHOST ; type ; PureRGBnote: CHANGED: typing changed to Fire/Ghost; original Fire/Fire restorable via Type Guy
 	db 190 ; catch rate
 	db 63 ; base exp
 

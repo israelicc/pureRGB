@@ -251,7 +251,7 @@ TypeGuysHouseTypeGuyText:
 	text_far_end _TypeGuysHouseTypeGuyFineText
 
 PokemonTypeGuyList::
-	db 48
+	db 49
 	db BUTTERFREE
 	db FEAROW
 	db SANDSHREW
@@ -300,4 +300,5 @@ PokemonTypeGuyList::
 	db KRABBY
 	db MAGMAR
 	db VENOMOTH
+	db VULPIX
 	db -1

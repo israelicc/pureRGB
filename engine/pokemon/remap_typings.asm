@@ -49,6 +49,7 @@ db MUK, POISON, POISON
 db KRABBY, WATER, WATER
 db MAGMAR, FIRE, FIRE
 db VENOMOTH, BUG, POISON
+db VULPIX, FIRE, FIRE
 db -1
 
 ; input: de = address of original typings in wram to be remapped
