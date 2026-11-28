@@ -483,6 +483,9 @@ MoveMysticCrystalBallText:
 	jr z, .printDone
 	cp DEWGONG
 	jr z, .printDone
+	cp BLASTOISE
+	ld hl, .hydroPumpText
+	jr z, .printDone
 	ld hl, .genericMovePowerIncreasesText
 .printDone
 	rst _PrintText
@@ -542,6 +545,8 @@ MoveMysticCrystalBallText:
 	text_far_end _MoveMysticAccuracy85
 .accuracyText
 	text_far_end _MoveMysticAccuracy100
+.hydroPumpText
+	text_far_end _MoveMysticAccuracy95Power110
 
 ; hl = start of sprite in wShadowOAM at tile ID attribute
 HorizontalFlipOverworldSprite:
@@ -638,6 +643,7 @@ MoveMysticMonsList:
 	db MAGMAR, DEX_MAGMAR
 	db OMASTAR, DEX_OMASTAR
 	db DRAGONITE, DEX_DRAGONITE
+	db BLASTOISE, DEX_BLASTOISE
 	db -1
 
 MoveMysticMonTextEntries:
@@ -681,3 +687,5 @@ OmastarMoveMysticText::
 	text_far_end _OmastarMoveMysticText
 DragoniteMoveMysticText::
 	text_far_end _DragoniteMoveMysticText
+BlastoiseMoveMysticText::
+	text_far_end _BlastoiseMoveMysticText

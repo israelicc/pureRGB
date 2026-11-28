@@ -142,6 +142,12 @@ _ArcanineMoveMysticText::
 	line "heroic hound."
 	prompt
 
+_BlastoiseMoveMysticText::
+	text_start
+	line "shelled"
+	cont "cannoneer."
+	prompt
+
 _MoveMysticMasterOfMoveText::
 	text "It's a master"
 	line "of @"
@@ -190,6 +196,13 @@ _MoveMysticAccuracy85::
 _MoveMysticAccuracy100::
 	text "Its ACCURACY"
 	line "increases to 100%!"
+	done
+
+_MoveMysticAccuracy95Power110::
+	text "Its POWER"
+	line "increases to 110"
+	next "and ACCURACY"
+	next "increases to 95%!"
 	done
 
 _MoveMysticJigglyWigglyOnlyLevel20Text::
