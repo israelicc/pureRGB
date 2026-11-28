@@ -539,10 +539,10 @@ MoveMysticCrystalBallText:
 .genericMovePowerIncreasesText
 	text_far_end _GenericMovePowerIncreasesText
 .jigglywigglytext
-	text_far _MoveMysticAccuracy95
+	text_far _MoveMysticAccuracy90
 	text_far_end _MoveMysticJigglyWigglyOnlyLevel20Text
 .hypnoText
-	text_far_end _MoveMysticAccuracy85
+	text_far_end _MoveMysticAccuracy90
 .accuracyText
 	text_far_end _MoveMysticAccuracy100
 .hydroPumpText

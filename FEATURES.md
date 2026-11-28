@@ -511,7 +511,8 @@ The fifth page contains some additional options.
   - SCREECH - Still lowers defense by 2 stages, but now has 90% accuracy, and also causes an effect "Echoing screeches" which will wake up any sleeping pokemon, and prevent sleep moves from being used. Echoing screeches will last for the whole battle! The move is used automatically if a pokemon that has it in their move list is attempted to be put to sleep by the opponent. Say NO to sleep moves if you want!
 - Some pokemon get SIGNATURE MOVES! This means they do more damage or get better accuracy with specific moves. For example, if ARBOK uses ACID, its power will be 100 instead of 50. An NPC in Saffron City can tell you which pokemon get signature moves and what the bonuses are to those moves. You can disable signature moves by turning off the MOVEMYSTIC option in the WORLD OPTIONS.
 - BLASTOISE has a signature HYDRO PUMP: 110 base power and 95% accuracy. Signature bonuses are exempt from the 90% accuracy cap.
-- JIGGLYPUFF and WIGGLYTUFF have a signature SING: 95% accuracy from level 20 onward.
+- JIGGLYPUFF and WIGGLYTUFF have a signature SING: 90% accuracy from level 20 onward.
+- HYPNO has a signature HYPNOSIS: 90% accuracy.
 - There are many more tweaks to moves. Check your MOVEDEX in game to see what a move you just saw's effects were, or see the wiki for a link to the complete move list. Be sure to try almost every move and don't write them off. Except for splash. It still does nothing as usual.
 
 ## Pokemon type changes

@@ -188,19 +188,14 @@ _MoveMysticBeedrillText::
 	cont "increases to 65!"
 	done
 
-_MoveMysticAccuracy85::
-	text "Its ACCURACY"
-	line "increases to 85%!"
-	done
-
 _MoveMysticAccuracy100::
 	text "Its ACCURACY"
 	line "increases to 100%!"
 	done
 
-_MoveMysticAccuracy95::
+_MoveMysticAccuracy90::
 	text "Its ACCURACY"
-	line "increases to 95%!"
+	line "increases to 90%!"
 	done
 
 _MoveMysticAccuracy95Power110::

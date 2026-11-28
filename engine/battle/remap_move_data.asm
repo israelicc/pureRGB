@@ -95,7 +95,7 @@ RemappableMoves::
 	db THUNDERPUNCH, ELECTABUZZ, 84, 0
 	db FIRE_PUNCH, MAGMAR, 84, 0
 	db ICE_PUNCH, JYNX, 84, 0
-	db HYPNOSIS, HYPNO, -1, 85 percent
+	db HYPNOSIS, HYPNO, -1, 90 percent
 	db DRAGON_RAGE, DRAGONITE, 80, 0
 	db WATERFALL, SEAKING, 128, 0
 	db DIZZY_PUNCH, KANGASKHAN, 104, 0
@@ -161,8 +161,8 @@ SingModifier::
 	cp 20
 	ret c
 	call GetMoveRemapData2
-	ld a, 95 percent
-	ld [de], a ; sing gets 95% accuracy for jigglypuff/wigglytuff if they're past level 20
+	ld a, 90 percent
+	ld [de], a ; sing gets 90% accuracy for jigglypuff/wigglytuff if they're past level 20
 	ret
 
 ExplosionSelfdestructModifier:
