@@ -161,8 +161,8 @@ SingModifier::
 	cp 20
 	ret c
 	call GetMoveRemapData2
-	ld a, 85 percent
-	ld [de], a ; sing gets 85% accuracy for jigglypuff/wigglytuff if they're past level 20
+	ld a, 95 percent
+	ld [de], a ; sing gets 95% accuracy for jigglypuff/wigglytuff if they're past level 20
 	ret
 
 ExplosionSelfdestructModifier:

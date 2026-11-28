@@ -198,6 +198,11 @@ _MoveMysticAccuracy100::
 	line "increases to 100%!"
 	done
 
+_MoveMysticAccuracy95::
+	text "Its ACCURACY"
+	line "increases to 95%!"
+	done
+
 _MoveMysticAccuracy95Power110::
 	text "Its POWER"
 	line "increases to 110"
