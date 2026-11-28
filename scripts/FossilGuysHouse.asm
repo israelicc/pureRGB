@@ -479,12 +479,13 @@ MoveMysticCrystalBallText:
 	ld hl, .hypnoText
 	jr z, .printDone
 	ld hl, .accuracyText
-	cp ARCANINE
-	jr z, .printDone
 	cp DEWGONG
 	jr z, .printDone
+	cp CHARIZARD
+	ld hl, .accuracy95Power110Text
+	jr z, .printDone
 	cp BLASTOISE
-	ld hl, .hydroPumpText
+	ld hl, .accuracy95Power110Text
 	jr z, .printDone
 	ld hl, .genericMovePowerIncreasesText
 .printDone
@@ -545,7 +546,7 @@ MoveMysticCrystalBallText:
 	text_far_end _MoveMysticAccuracy90
 .accuracyText
 	text_far_end _MoveMysticAccuracy100
-.hydroPumpText
+.accuracy95Power110Text
 	text_far_end _MoveMysticAccuracy95Power110
 
 ; hl = start of sprite in wShadowOAM at tile ID attribute
@@ -629,7 +630,7 @@ MoveMysticMonsList:
 	db JIGGLYPUFF, $FF
 	db WIGGLYTUFF, DEX_WIGGLYTUFF
 	db GOLDUCK, DEX_GOLDUCK
-	db ARCANINE, DEX_ARCANINE
+	db CHARIZARD, DEX_CHARIZARD
 	db GOLEM, DEX_GOLEM
 	db DEWGONG, DEX_DEWGONG
 	db HYPNO, DEX_HYPNO
@@ -659,8 +660,8 @@ WigglytuffMoveMysticText::
 	text_far_end _WigglytuffMoveMysticText
 GolduckMoveMysticText::
 	text_far_end _GolduckMoveMysticText
-ArcanineMoveMysticText::
-	text_far_end _ArcanineMoveMysticText
+CharizardMoveMysticText::
+	text_far_end _CharizardMoveMysticText
 GolemMoveMysticText::
 	text_far_end _GolemMoveMysticText
 DewgongMoveMysticText::

@@ -137,9 +137,10 @@ _DewgongMoveMysticText::
 	line "splendid seal."
 	prompt
 
-_ArcanineMoveMysticText::
+_CharizardMoveMysticText::
 	text_start
-	line "heroic hound."
+	line "flaming"
+	cont "flyer."
 	prompt
 
 _BlastoiseMoveMysticText::

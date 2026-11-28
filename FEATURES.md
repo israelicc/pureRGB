@@ -513,6 +513,7 @@ The fifth page contains some additional options.
 - BLASTOISE has a signature HYDRO PUMP: 110 base power and 95% accuracy. Signature bonuses are exempt from the 90% accuracy cap.
 - JIGGLYPUFF and WIGGLYTUFF have a signature SING: 90% accuracy from level 20 onward.
 - HYPNO has a signature HYPNOSIS: 90% accuracy.
+- CHARIZARD has a signature FIRE BLAST: 110 base power and 95% accuracy.
 - There are many more tweaks to moves. Check your MOVEDEX in game to see what a move you just saw's effects were, or see the wiki for a link to the complete move list. Be sure to try almost every move and don't write them off. Except for splash. It still does nothing as usual.
 
 ## Pokemon type changes
