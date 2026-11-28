@@ -462,41 +462,41 @@ The fifth page contains some additional options.
 - When walking to leave, your rival in Silph Co will visibly "Warp away" when he hits the warp tile instead of just disappearing.
 
 ## Move changes
-- Disable disables the previously selected move of the opponent. If they haven't selected a move yet, it chooses a random move. It has 85% accuracy. It lasts 2-7 turns.
+- Disable disables the previously selected move of the opponent. If they haven't selected a move yet, it chooses a random move. It has 80% accuracy. It lasts 2-7 turns.
 - Trapping moves only last 2 or 3 turns but deal a bit more damage to compensate. 2/3 chance of 2 turns, 1/3 chance of 3 turns.
 - 7 moves that people almost never use were renamed and changed to have much more useful effects (mostly based on unused prototype moves):
-  - CONSTRICT is now SIPHON SNAG - 75 base power, electric type, move that heals status effects on the user, or one pokemon in your party if the user doesn't have status, 100% accuracy (Inspired by the unused prototype moves `PARALYZING SCISSORS` and `ELEKITER`)
-  - TAKE DOWN is now HEAT RUSH - 75 base power, fire type, 30% chance of burn, 100% accuracy. If used by a FIRE type pokemon, also has a 40% chance of increasing SPECIAL stat by one stage. (Inspired by the unused prototype move `MEGA FIRE`)
+  - CONSTRICT is now SIPHON SNAG - 75 base power, electric type, move that heals status effects on the user, or one pokemon in your party if the user doesn't have status, 90% accuracy (Inspired by the unused prototype moves `PARALYZING SCISSORS` and `ELEKITER`)
+  - TAKE DOWN is now HEAT RUSH - 75 base power, fire type, 30% chance of burn, 90% accuracy. If used by a FIRE type pokemon, also has a 40% chance of increasing SPECIAL stat by one stage. (Inspired by the unused prototype move `MEGA FIRE`)
   - KINESIS is now FIREWALL - 20 base power, fire type, causes burn, 90% accuracy (Inspired by the unused prototype move `F WALL`). If used on a pokemon that is already burned, power increases to 40. If used again after that, power increases to a maximum of 80. If the user is at least level 50, the increases are instead to 80 and 140 power maximum.
-  - COUNTER is now DRAIN PUNCH - 75 base power, fighting type, drains HP, 100% accuracy
+  - COUNTER is now DRAIN PUNCH - 75 base power, fighting type, drains HP, 90% accuracy
   - RAZOR WIND is now ROOST - heals 1/2 max HP
-  - SLAM is now FILTHY SLAM - 80 base power, poison type, no additional effect, 100% accuracy. Power increases to 130 if the target is poisoned.  (Inspired by the unused prototype move `GASTRO ACID`)
-  - FURY SWIPES is now DUST CLAW - 40 base power, ground type, no additional effect, 100% accuracy (early-game ground type move) (Inspired by the numerous cut content physical moves)
+  - SLAM is now FILTHY SLAM - 80 base power, poison type, no additional effect, 90% accuracy. Power increases to 130 if the target is poisoned.  (Inspired by the unused prototype move `GASTRO ACID`)
+  - FURY SWIPES is now DUST CLAW - 40 base power, ground type, no additional effect, 90% accuracy (early-game ground type move) (Inspired by the numerous cut content physical moves)
 - Some moves that were fairly useless were made less useless
-  - WHIRLWIND - 110 base power, flying type, 30% chance of confusion, 85% accuracy
+  - WHIRLWIND - 110 base power, flying type, 30% chance of confusion, 80% accuracy
   - WITHDRAW - heals around 1/3 max HP and raises DEFENSE. Doesn't do anything if you have full health.
   - GROWTH - heals around 1/3 max HP and raises SPECIAL. Doesn't do anything if you have full health.
   - DEFENSE CURL - makes all SUPER EFFECTIVE moves do normal damage to the user until the user switches out
   - MEDITATE - raises all of attack, speed, and special by 1 stage
-  - SUBMISSION - 60 base power, fighting type, raises attack by 1 stage, 100% accuracy
-  - CUT - 70 base power, bug type, no additional effect, 100% accuracy
-  - FLASH - 60 base power, electric type, priority move, 10% chance of flinching, 100% accuracy
+  - SUBMISSION - 60 base power, fighting type, raises attack by 1 stage, 90% accuracy
+  - CUT - 70 base power, bug type, no additional effect, 90% accuracy
+  - FLASH - 60 base power, electric type, priority move, 10% chance of flinching, 90% accuracy
   - CONVERSION - The user can convert between DEFENSE mode and ATTACK mode. DEFENSE mode halves all damage to the user. ATTACK mode will remove defense mode, but will use an attack that is guaranteed to be super effective against the opponent.
-  - COMET PUNCH - 60 base power, fighting type, priority move, 100% accuracy
+  - COMET PUNCH - 60 base power, fighting type, priority move, 90% accuracy
   - KARATE CHOP, MEGA PUNCH, MEGA KICK, STRENGTH, and DIZZY PUNCH are all Fighting type moves now
-  - VICEGRIP - 75 base power, bug type, 30% chance of paralysis, 100% accuracy
-  - WING ATTACK - 50 base power, flying type, priority move, 100% accuracy
+  - VICEGRIP - 75 base power, bug type, 30% chance of paralysis, 90% accuracy
+  - WING ATTACK - 50 base power, flying type, priority move, 90% accuracy
   - BIDE - Raises attack and defense both by 1 stage
-  - SELFDESTRUCT - 140 base power, fire type, deals heavy recoil, 100% accuracy. If you have less than 1/3 health left, it will be 250 power and half the opponent's defense, but also makes the user faint immediately.
-  - EXPLOSION - 140 base power, rock type, deals heavy recoil, 100% accuracy. If you have less than 1/3 health left, it will be 250 power and half the opponent's defense, but also makes the user faint immediately.
-  - SKULL BASH - 100 base power, rock type, if it misses it deals crash damage like jump kick/hi jump kick, 90% accuracy
-  - SPIKE CANNON - 42 base power, rock type, hits 2 or 3 times (50% chance of each outcome), 100% accuracy
-  - POISON GAS - 60 base power, poison type, high critical hit ratio, 10% chance of poison, 100% accuracy
-  - LEECH LIFE - 70 base power, bug type, drains HP, 100% accuracy
-  - ROCK SLIDE and ROCK THROW both have 100% accuracy
+  - SELFDESTRUCT - 140 base power, fire type, deals heavy recoil, 90% accuracy. If you have less than 1/3 health left, it will be 250 power and half the opponent's defense, but also makes the user faint immediately.
+  - EXPLOSION - 140 base power, rock type, deals heavy recoil, 90% accuracy. If you have less than 1/3 health left, it will be 250 power and half the opponent's defense, but also makes the user faint immediately.
+  - SKULL BASH - 100 base power, rock type, if it misses it deals crash damage like jump kick/hi jump kick, 85% accuracy (100% for ROCK or CRYSTAL-type users)
+  - SPIKE CANNON - 42 base power, rock type, hits 2 or 3 times (50% chance of each outcome), 90% accuracy
+  - POISON GAS - 60 base power, poison type, high critical hit ratio, 10% chance of poison, 90% accuracy
+  - LEECH LIFE - 70 base power, bug type, drains HP, 90% accuracy
+  - ROCK SLIDE and ROCK THROW both have 90% accuracy
   - MIRROR MOVE - is a priority move and always uses the previous attack the opponent used regardless of if the pokemon that used it fainted
   - MIMIC - you can still choose the exact move to mimic, but now it will use that move the same turn you mimic it
-  - BONEMERANG - 60 base power, hits twice, 95 accuracy, 30% chance of lowering opponent's speed. It also can hit FLYING-type pokemon for neutral damage unlike other GROUND-type moves.
+  - BONEMERANG - 60 base power, hits twice, 90 accuracy, 30% chance of lowering opponent's speed. It also can hit FLYING-type pokemon for neutral damage unlike other GROUND-type moves.
   - SUPER FANG - now deals a set 2/3 the opponent's HP instead of 1/2. Useful for catching rare pokemon!
   - TELEPORT - actually does something in trainer battles now! The user will switch out, and heal 25% health by doing so. Still works the same as it used to when wild pokemon use it.
   - DOUBLESLAP - does double damage on sleeping pokemon! But also makes them wake up.
@@ -506,8 +506,8 @@ The fifth page contains some additional options.
   - LEECH SEED - will do more damage per turn depending on the opponent's resistance to GRASS type. It will stay at 1/16th of their HP per turn if they resist GRASS type, 1/8th if GRASS is normally effective, and 3/16th if they are weak to GRASS type.
   - SMOKESCREEN doesn't affect FIRE-type pokemon. (Allows some counter-play to these moves)
   - SAND-ATTACK doesn't affect GROUND or FLYING-type pokemon. (Allows some counter-play to these moves)
-  - TOXIC - 100% accuracy when used by poison pokemon.
-  - SCREECH - Still lowers defense by 2 stages, but now never misses, and also causes an effect "Echoing screeches" which will wake up any sleeping pokemon, and prevent sleep moves from being used. Echoing screeches will last for the whole battle! The move is used automatically if a pokemon that has it in their move list is attempted to be put to sleep by the opponent. Say NO to sleep moves if you want!
+  - TOXIC - 85% accuracy normally, 100% when used by poison pokemon.
+  - SCREECH - Still lowers defense by 2 stages, but now has 90% accuracy, and also causes an effect "Echoing screeches" which will wake up any sleeping pokemon, and prevent sleep moves from being used. Echoing screeches will last for the whole battle! The move is used automatically if a pokemon that has it in their move list is attempted to be put to sleep by the opponent. Say NO to sleep moves if you want!
 - Some pokemon get SIGNATURE MOVES! This means they do more damage or get better accuracy with specific moves. For example, if ARBOK uses ACID, its power will be 100 instead of 50. An NPC in Saffron City can tell you which pokemon get signature moves and what the bonuses are to those moves. You can disable signature moves by turning off the MOVEMYSTIC option in the WORLD OPTIONS.
 - There are many more tweaks to moves. Check your MOVEDEX in game to see what a move you just saw's effects were, or see the wiki for a link to the complete move list. Be sure to try almost every move and don't write them off. Except for splash. It still does nothing as usual.
 

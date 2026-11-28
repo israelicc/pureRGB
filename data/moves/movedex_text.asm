@@ -1130,7 +1130,9 @@ _ScreechDexEntry::
 	next "used if the <user>"
 	next "is put to sleep."
 
-	bage "Never misses"
+	bage "Has a 90%"
+	next "chance to hit"
+	next "the <opponent>"
 	dex
 
 _DoubleTeamDexEntry::
