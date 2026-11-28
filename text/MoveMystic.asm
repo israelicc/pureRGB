@@ -149,6 +149,12 @@ _BlastoiseMoveMysticText::
 	cont "cannoneer."
 	prompt
 
+_VenusaurMoveMysticText::
+	text_start
+	line "verdant"
+	cont "bulwark."
+	prompt
+
 _MoveMysticMasterOfMoveText::
 	text "It's a master"
 	line "of @"

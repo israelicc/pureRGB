@@ -105,6 +105,7 @@ RemappableMoves::
 	db BLIZZARD, DEWGONG, -1, 100 percent
 	db PSYBEAM, GOLDUCK, 84, 0
 	db HYDRO_PUMP, BLASTOISE, 110, 95 percent ; PureRGBnote: ADDED: signature HYDRO PUMP for BLASTOISE (110 power, 95% accuracy)
+	db SOLARBEAM, VENUSAUR, 110, 95 percent ; PureRGBnote: ADDED: signature SOLARBEAM for VENUSAUR (110 power, 95% accuracy)
 	db -1
 
 ModifierFuncs:

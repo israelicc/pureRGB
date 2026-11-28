@@ -1973,6 +1973,7 @@ CharizardEvosMoves:
 	db 31, SLASH
 	db 41, FLAMETHROWER
 	db 48, FIRE_SPIN
+	db 50, FIRE_BLAST
 	db 0
 
 OddishEvosMoves:

@@ -487,6 +487,9 @@ MoveMysticCrystalBallText:
 	cp BLASTOISE
 	ld hl, .accuracy95Power110Text
 	jr z, .printDone
+	cp VENUSAUR
+	ld hl, .accuracy95Power110Text
+	jr z, .printDone
 	ld hl, .genericMovePowerIncreasesText
 .printDone
 	rst _PrintText
@@ -645,6 +648,7 @@ MoveMysticMonsList:
 	db OMASTAR, DEX_OMASTAR
 	db DRAGONITE, DEX_DRAGONITE
 	db BLASTOISE, DEX_BLASTOISE
+	db VENUSAUR, DEX_VENUSAUR
 	db -1
 
 MoveMysticMonTextEntries:
@@ -690,3 +694,5 @@ DragoniteMoveMysticText::
 	text_far_end _DragoniteMoveMysticText
 BlastoiseMoveMysticText::
 	text_far_end _BlastoiseMoveMysticText
+VenusaurMoveMysticText::
+	text_far_end _VenusaurMoveMysticText

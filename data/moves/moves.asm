@@ -71,7 +71,7 @@ Moves:
 	move FLAMETHROWER, BURN_SIDE_EFFECT1,           76, FIRE,         90, 15
 	move MIST,         MIST_EFFECT,                  0, ICE,          90, 30
 	move WATER_GUN,    NO_ADDITIONAL_EFFECT,        32, WATER,        90, 25
-	move HYDRO_PUMP,   NO_ADDITIONAL_EFFECT,       96,  WATER,         85,  5
+	move HYDRO_PUMP,   NO_ADDITIONAL_EFFECT,       96,  WATER,         85, 10
 	move SURF,         NO_ADDITIONAL_EFFECT,        76, WATER,        90, 15
 	move ICE_BEAM,     FREEZE_SIDE_EFFECT1,         76, ICE,          90, 10
 	move BLIZZARD,     FREEZE_SIDE_EFFECT1,        96,  ICE,           90,  5
@@ -141,7 +141,7 @@ Moves:
 	move SMOG,         POISON_SIDE_EFFECT2,         32, POISON,       90, 20
 	move SLUDGE,       POISON_SIDE_EFFECT2,         72, POISON,       90, 20
 	move BONE_CLUB,    FLINCH_SIDE_EFFECT1,         52, GROUND,       90, 20
-	move FIRE_BLAST,   BURN_SIDE_EFFECT2,          96,  FIRE,          85,  5
+	move FIRE_BLAST,   BURN_SIDE_EFFECT2,          96,  FIRE,          85, 10
 	move WATERFALL,    FLINCH_SIDE_EFFECT2,         64, WATER,        90, 15
 	move CLAMP,        TRAPPING_EFFECT,             20, WATER,         80, 15
 	move SWIFT,        SWIFT_EFFECT,                48, ICE,          100, 20 ; priority move
