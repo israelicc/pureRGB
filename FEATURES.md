@@ -517,7 +517,7 @@ As soon as you have your first badge (Boulderbadge) from Pewter City, there is a
 - Vulpix/Ninetales are Fire/Ghost
 - Golduck is Water/Psychic
 - Seadra is Water/Dragon
-- Marowak is Ground/Ghost
+- Cubone/Marowak are Ground/Ghost
 - Kabuto/Kabutops are Rock/Bug
 - Butterfree is Bug/Psychic
 - Doduo/Dodrio are Flying/Ground

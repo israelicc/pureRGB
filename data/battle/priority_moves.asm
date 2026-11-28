@@ -15,7 +15,7 @@ PriorityMoves:
 	db THUNDER_WAVE
 	db GLARE
 	db POISONPOWDER
-	db TOXIC
+; PureRGBnote: CHANGED: TOXIC no longer has priority; resolves by normal speed order.
 ; PureRGBnote: ADDED: FIREWALL joins the status-move priority tier.
 	db KINESIS ; FIREWALL
 ; PureRGBnote: ADDED: stat-drop moves join the same priority list; faster move still wins ties.
