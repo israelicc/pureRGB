@@ -25,7 +25,7 @@ Moves:
 	move THUNDERPUNCH, PARALYZE_SIDE_EFFECT1,       60, ELECTRIC,     100, 15
 	move SCRATCH,      NO_ADDITIONAL_EFFECT,        32, NORMAL,       100, 35
 	move VICEGRIP,     PARALYZE_SIDE_EFFECT2,       60, BUG,          100, 30
-	move GUILLOTINE,   OHKO_EFFECT,                  1, BUG,           30,  5
+	move GUILLOTINE,   OHKO_EFFECT,                  1, BUG,          100,  1
 	move RAZOR_WIND,   HEAL_EFFECT,                  0, FLYING,       100, 10 ; -> ROOST
 	move SWORDS_DANCE, ATTACK_UP2_EFFECT,            0, FIRE,         100, 30
 	move CUT,          NO_ADDITIONAL_EFFECT,        56, BUG,          100, 30
@@ -45,7 +45,7 @@ Moves:
 	move HEADBUTT,     FLINCH_SIDE_EFFECT2,         60, NORMAL,       100, 15
 	move HORN_ATTACK,  NO_ADDITIONAL_EFFECT,        52, ROCK,         100, 25
 	move FURY_ATTACK,  ATTACK_TWICE_EFFECT,         32, FLYING,       100, 20
-	move HORN_DRILL,   OHKO_EFFECT,                  1, NORMAL,        30,  5
+	move HORN_DRILL,   OHKO_EFFECT,                  1, NORMAL,       100,  1
 	move TACKLE,       NO_ADDITIONAL_EFFECT,        28, NORMAL,       100, 35
 	move BODY_SLAM,    PARALYZE_SIDE_EFFECT2,       68, NORMAL,       100, 15
 	move WRAP,         TRAPPING_EFFECT,             18, NORMAL,        85, 15
@@ -103,7 +103,7 @@ Moves:
 	move THUNDER,      PARALYZE_SIDE_EFFECT1,      96,  ELECTRIC,      90, 10
 	move ROCK_THROW,   NO_ADDITIONAL_EFFECT,        40, ROCK,         100, 15
 	move EARTHQUAKE,   NO_ADDITIONAL_EFFECT,       80,  GROUND,       100, 10
-	move FISSURE,      OHKO_EFFECT,                  1, GROUND,        30,  5
+	move FISSURE,      OHKO_EFFECT,                  1, GROUND,       100,  1
 	move DIG,          CHARGE_EFFECT,               64, GROUND,       100, 10
 	move TOXIC,        POISON_EFFECT,                0, POISON,        90, 10
 	move CONFUSION,    CONFUSION_SIDE_EFFECT,       40, PSYCHIC_TYPE, 100, 25

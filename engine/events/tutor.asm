@@ -1,5 +1,4 @@
 CeladonMoveTutorMoves::
-	dbw SELFDESTRUCT, SelfdestructLearnset
 	dbw EXPLOSION,    ExplosionLearnset
 	dbw TRI_ATTACK,   TriAttackLearnset
 	dbw DREAM_EATER,  DreamEaterLearnset

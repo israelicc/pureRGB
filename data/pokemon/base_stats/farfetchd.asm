@@ -10,7 +10,7 @@
 	INCBIN "gfx/pokemon/front/farfetchd.pic", 0, 1 ; sprite dimensions
 	dw FarfetchdPicFront, FarfetchdPicBackSW
 
-	db PECK, SAND_ATTACK, LEER, MIRROR_MOVE ; level 1 learnset
+	db PECK, NO_MOVE, LEER, MIRROR_MOVE ; level 1 learnset ; PureRGBnote: CHANGED: banned status moves removed
 	db GROWTH_FAST ; growth rate
 
 	; tm/hm learnset

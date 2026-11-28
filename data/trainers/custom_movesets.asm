@@ -77,7 +77,7 @@ ChampArenaErikaMoveset:
 	; victreebel
 	db SLASH
 	db EGG_BOMB
-	db SELFDESTRUCT
+	db EXPLOSION
 	db RAZOR_LEAF
 	; tangela
 	db FLASH
@@ -139,7 +139,7 @@ ChampArenaBlaineMoveset:
 
 ChampArenaSurgeMoveset:
 	; electrode
-	db SELFDESTRUCT
+	db EXPLOSION
 	db SWIFT
 	db THUNDERBOLT
 	db MEGA_DRAIN
@@ -389,7 +389,7 @@ ChampArenaBrockMoveset:
 	db SLASH
 	; onix
 	db WITHDRAW
-	db SELFDESTRUCT
+	db EXPLOSION
 	db EARTHQUAKE
 	db SPIKE_CANNON
 
@@ -417,7 +417,7 @@ ChampArenaAgathaMoveset:
 	; tangela
 	db MEGA_DRAIN
 	db FLASH
-	db SELFDESTRUCT
+	db EXPLOSION
 	db SPORE
 	; gengar
 	db BARRAGE

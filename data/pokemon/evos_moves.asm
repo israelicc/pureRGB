@@ -368,7 +368,6 @@ MukEvosMoves:
 	db 0
 ; Learnset
 	db 14, ACID
-	db 23, MINIMIZE
 	db 26, SLAM ; FILTHY SLAM
 	db 29, BODY_SLAM
 	db 33, ACID_ARMOR
@@ -562,7 +561,6 @@ ScytherEvosMoves:
 	db 17, WING_ATTACK
 	db 19, FOCUS_ENERGY
 	db 23, PIN_MISSILE
-	db 25, DOUBLE_TEAM
 	db 27, FURY_ATTACK
 	db 32, SWORDS_DANCE
 	db 38, TWINEEDLE
@@ -631,7 +629,7 @@ TangelaEvosMoves:
 	db 38, RAZOR_LEAF
 	db 44, SPORE
 	db 49, DREAM_EATER
-	db 54, SELFDESTRUCT
+	db 54, EXPLOSION
 	db 0
 
 NothingEvosMoves:
@@ -656,7 +654,7 @@ OnixEvosMoves:
 	db 39, EARTHQUAKE
 	db 42, SPIKE_CANNON
 	db 45, WITHDRAW
-	db 52, SELFDESTRUCT
+	db 52, EXPLOSION
 	db 0
 
 
@@ -685,7 +683,6 @@ PidgeyEvosMoves:
 	db 0
 ; Learnset
 	db 5, GUST
-	db 6, SAND_ATTACK
 	db 12, QUICK_ATTACK
 	db 19, WING_ATTACK
 	db 26, RAZOR_WIND ; ROOST
@@ -725,7 +722,7 @@ GolemEvosMoves:
 	db 13, FURY_SWIPES ; DUST CLAW
 	db 16, ROCK_THROW
 	db 19, DEFENSE_CURL
-	db 21, SELFDESTRUCT
+	db 21, EXPLOSION
 	db 28, ROCK_SLIDE
 	db 31, BARRAGE
 	db 34, GLARE
@@ -742,7 +739,6 @@ ChanseyEvosMoves:
 ; Learnset
 	db 18, SEISMIC_TOSS
 	db 23, SING
-	db 28, MINIMIZE
 	db 34, BARRAGE
 	db 41, SOFTBOILED
 	db 47, EGG_BOMB
@@ -805,7 +801,6 @@ HitmonchanEvosMoves:
 ; Evolutions
 	db 0
 ; Learnset
-	db 19, DOUBLE_TEAM
 	db 22, COMET_PUNCH
 	db 24, FIRE_PUNCH
 	db 25, ICE_PUNCH
@@ -919,7 +914,6 @@ MagmarEvosMoves:
 	db 0
 ; Learnset
 	db 15, SMOG
-	db 17, SMOKESCREEN
 	db 20, ROLLING_KICK
 	db 22, CONFUSE_RAY
 	db 24, TELEPORT
@@ -963,7 +957,7 @@ MagnetonEvosMoves:
 	db 38, CLAMP
 	db 43, CONVERSION
 	db 47, THUNDER
-	db 52, SELFDESTRUCT
+	db 52, EXPLOSION
 	db 0
 
 KoffingEvosMoves: ; same learnset as weezing below
@@ -974,12 +968,11 @@ WeezingEvosMoves:
 ; Learnset
 	db 13, BARRAGE
 	db 17, ROAR
-	db 21, SMOKESCREEN
 	db 24, ACID
 	db 26, HEADBUTT
 	db 30, SLUDGE
 	db 33, HAZE
-	db 36, SELFDESTRUCT
+	db 36, EXPLOSION
 	db 42, GROWTH
 	db 46, POISON_GAS
 	db 50, EGG_BOMB
@@ -1036,7 +1029,6 @@ DugtrioEvosMoves:
 	db 13, GROWL
 	db 15, FURY_SWIPES ; DUST CLAW
 	db 19, DIG
-	db 24, SAND_ATTACK
 	db 30, SLAM ; FILTHY SLAM
 	db 35, SLASH
 	db 39, EARTHQUAKE
@@ -1116,7 +1108,6 @@ DodrioEvosMoves:
 	db 0
 ; Learnset
 	db 10, FURY_SWIPES ; DUST CLAW
-	db 14, DOUBLE_TEAM
 	db 17, STOMP
 	db 20, FURY_ATTACK
 	db 23, RAGE
@@ -1327,13 +1318,11 @@ SeadraEvosMoves:
 	db 0
 ; Learnset
 	db 14, WATER_GUN
-	db 17, SMOKESCREEN
 	db 21, BUBBLEBEAM
 	db 24, MEGA_DRAIN
 	db 26, LOVELY_KISS
 	db 31, PIN_MISSILE
 	db 35, WATERFALL
-	db 39, DOUBLE_TEAM
 	db 44, DRAGON_RAGE
 	db 49, HYDRO_PUMP
 	db 0
@@ -1343,7 +1332,6 @@ SandshrewEvosMoves:
 	db EVOLVE_LEVEL, 23, SANDSLASH
 	db 0
 ; Learnset
-	db 10, SAND_ATTACK
 	db 12, POISON_STING
 	db 14, SHARPEN
 	db 17, PIN_MISSILE
@@ -1359,7 +1347,6 @@ SandslashEvosMoves:
 ; Evolutions
 	db 0
 ; Learnset
-	db 10, SAND_ATTACK
 	db 12, POISON_STING
 	db 14, SHARPEN
 	db 17, PIN_MISSILE
@@ -1400,7 +1387,6 @@ WigglytuffEvosMoves:
 	db 37, DIZZY_PUNCH
 	db 42, DOUBLE_EDGE
 	db 50, EXPLOSION
-	db 60, MINIMIZE
 	db 0
 
 EeveeEvosMoves:
@@ -1444,7 +1430,6 @@ JolteonEvosMoves: ; Automatically tries to learn THUNDERSHOCK on evolution
 	db 14, ROAR
 	db 18, STOMP
 	db 21, THUNDER_WAVE
-	db 25, DOUBLE_TEAM
 	db 28, THUNDERBOLT
 	db 32, BARRIER
 	db 38, PIN_MISSILE
@@ -1676,7 +1661,7 @@ ElectrodeEvosMoves:
 	db 24, THUNDER_WAVE
 	db 28, SCREECH
 	db 31, THUNDERBOLT
-	db 35, SELFDESTRUCT
+	db 35, EXPLOSION
 	db 39, REFLECT
 	db 42, SWIFT
 	db 48, EGG_BOMB
@@ -1701,7 +1686,6 @@ ClefableEvosMoves:
 	db 54, DREAM_EATER
 	db 54, LOVELY_KISS
 	db 59, MIST
-	db 65, MINIMIZE
 	db 0
 
 AbraEvosMoves:
@@ -1719,7 +1703,6 @@ PidgeotEvosMoves:
 	db 0
 ; Learnset
 	db 5, GUST
-	db 6, SAND_ATTACK
 	db 12, QUICK_ATTACK
 	db 19, WING_ATTACK
 	db 26, RAZOR_WIND ; ROOST
@@ -1878,7 +1861,7 @@ GeodudeEvosMoves:
 	db 13, FURY_SWIPES ; DUST CLAW
 	db 16, ROCK_THROW
 	db 19, DEFENSE_CURL
-	db 21, SELFDESTRUCT
+	db 21, EXPLOSION
 	db 28, ROCK_SLIDE
 	db 31, BARRAGE
 	db 34, GLARE
@@ -1898,7 +1881,7 @@ PorygonEvosMoves:
 	db 28, RECOVER
 	db 35, CONVERSION
 	db 42, PSYCHIC_M
-	db 54, SELFDESTRUCT
+	db 54, EXPLOSION
 	db 0
 
 AerodactylEvosMoves:
@@ -1920,7 +1903,6 @@ CharmanderEvosMoves:
 	db 7, LEER
 	db 9, EMBER
 	db 12, FURY_SWIPES ; DUST CLAW
-	db 15, SMOKESCREEN
 	db 18, KINESIS ; FIREWALL
 	db 23, RAGE
 	db 26, TAKE_DOWN ; HEAT RUSH
@@ -1953,7 +1935,6 @@ CharmeleonEvosMoves:
 	db 7, LEER
 	db 9, EMBER
 	db 13, FURY_SWIPES ; DUST CLAW
-	db 15, SMOKESCREEN
 	db 19, KINESIS ; FIREWALL
 	db 24, RAGE
 	db 28, TAKE_DOWN ; HEAT RUSH
@@ -1985,7 +1966,6 @@ CharizardEvosMoves:
 	db 7, LEER
 	db 9, EMBER
 	db 13, FURY_SWIPES ; DUST CLAW
-	db 15, SMOKESCREEN
 	db 19, KINESIS ; FIREWALL
 	db 24, RAGE
 	db 28, TAKE_DOWN ; HEAT_RUSH
@@ -2043,7 +2023,7 @@ BellsproutEvosMoves:
 	db 35, RAZOR_LEAF
 	db 42, VICEGRIP
 	db 48, EGG_BOMB
-	db 54, SELFDESTRUCT
+	db 54, EXPLOSION
 	db 58, GROWTH
 	db 0
 
@@ -2062,6 +2042,6 @@ VictreebelEvosMoves:
 	db 35, RAZOR_LEAF
 	db 42, VICEGRIP
 	db 48, EGG_BOMB
-	db 54, SELFDESTRUCT
+	db 54, EXPLOSION
 	db 58, GROWTH
 	db 0

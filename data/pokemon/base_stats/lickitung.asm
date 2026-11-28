@@ -10,7 +10,7 @@
 	INCBIN "gfx/pokemon/front/lickitung.pic", 0, 1 ; sprite dimensions
 	dw LickitungPicFront, LickitungPicBackSW
 
-	db LICK, POUND, NO_MOVE, NO_MOVE ; level 1 learnset
+	db LICK, SCRATCH, NO_MOVE, NO_MOVE ; level 1 learnset ; PureRGBnote: CHANGED: level-1 pound -> scratch
 	db GROWTH_MEDIUM_FAST ; growth rate
 
 	; tm/hm learnset

@@ -127,12 +127,12 @@ _GuillotineDexEntry::
 	next "violently crush"
 	next "the <opponent>."
 	; fall through
+; PureRGBnote: CHANGED: OHKO accuracy/PP updated (100 acc, 1 PP); speed gate unchanged.
 _GenericOHKOText::
-	bage "Always KOs the"
-	next "<opponent>, but"
-	next "misses a lot."
-
-	bage "Doesn't work on"
+	bage "KOs the <opponent>"
+	next "in one hit, but"
+	next "only once per"
+	bage "battle. Fails on"
 	next "<opponent>s with"
 	next "higher SPEED"
 	dex
