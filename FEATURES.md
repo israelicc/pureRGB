@@ -462,6 +462,7 @@ The fifth page contains some additional options.
 - When walking to leave, your rival in Silph Co will visibly "Warp away" when he hits the warp tile instead of just disappearing.
 
 ## Move changes
+- Level-up moves now all fall within levels 5-50, the game's level cap. Moves that used to be learned above level 50 were moved down into levels 46-50, so no learnset move is wasted and every pokemon with a learnset can now master it.
 - Disable disables the previously selected move of the opponent. If they haven't selected a move yet, it chooses a random move. It has 80% accuracy. It lasts 2-7 turns.
 - Trapping moves only last 2 or 3 turns but deal a bit more damage to compensate. 2/3 chance of 2 turns, 1/3 chance of 3 turns.
 - 7 moves that people almost never use were renamed and changed to have much more useful effects (mostly based on unused prototype moves):
