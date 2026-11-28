@@ -10,7 +10,7 @@
 	INCBIN "gfx/pokemon/front/raticate.pic", 0, 1 ; sprite dimensions
 	dw RaticatePicFront, RaticatePicBackSW
 
-	db TACKLE, TAIL_WHIP, QUICK_ATTACK, NO_MOVE ; level 1 learnset
+	db TACKLE, LEER, QUICK_ATTACK, NO_MOVE ; level 1 learnset ; PureRGBnote: CHANGED: level-1 Tail Whip -> Leer
 	db GROWTH_MEDIUM_FAST ; growth rate
 
 	; tm/hm learnset

@@ -10,7 +10,7 @@
 	INCBIN "gfx/pokemon/front/vulpix.pic", 0, 1 ; sprite dimensions
 	dw VulpixPicFront, VulpixPicBackSW
 
-	db EMBER, TAIL_WHIP, NO_MOVE, NO_MOVE ; level 1 learnset
+	db EMBER, LEER, NO_MOVE, NO_MOVE ; level 1 learnset ; PureRGBnote: CHANGED: level-1 Tail Whip -> Leer
 	db GROWTH_MEDIUM_FAST ; growth rate
 
 	; tm/hm learnset

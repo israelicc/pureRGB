@@ -1772,7 +1772,8 @@ PonytaEvosMoves: ; same learnset as rapidash below
 RapidashEvosMoves:
 	db 0
 ; Learnset
-	db 9, TAIL_WHIP
+; PureRGBnote: CHANGED: Tail Whip -> Leer
+	db 9, LEER
 	db 18, KINESIS ; FIREWALL
 	db 21, STOMP
 	db 25, FOCUS_ENERGY

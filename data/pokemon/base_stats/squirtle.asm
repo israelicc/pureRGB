@@ -10,7 +10,7 @@
 	INCBIN "gfx/pokemon/front/squirtle.pic", 0, 1 ; sprite dimensions
 	dw SquirtlePicFront, SquirtlePicBackSW
 
-	db TACKLE, TAIL_WHIP, NO_MOVE, NO_MOVE ; level 1 learnset
+	db TACKLE, LEER, NO_MOVE, NO_MOVE ; level 1 learnset ; PureRGBnote: CHANGED: level-1 Tail Whip -> Leer
 	db GROWTH_MEDIUM_SLOW ; growth rate
 
 	; tm/hm learnset
