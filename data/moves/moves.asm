@@ -1,5 +1,6 @@
 ; PureRGBnote: CHANGED: Many move effects or values were tweaked/changed
 ; PureRGBnote: CHANGED: Damaging move powers scaled ~20% lower (floor 15) since MAX_LEVEL = 50, to lengthen battles. Selfdestruct and Explosion keep original power.
+; PureRGBnote: CHANGED: non-signature moves with accuracy <= 90 now lose 5 accuracy.
 
 MACRO move
 	db \1 ; animation (interchangeable with move id)
@@ -16,7 +17,7 @@ Moves:
 	table_width MOVE_LENGTH
 	move POUND,        NO_ADDITIONAL_EFFECT,        32, NORMAL,       100, 35
 	move KARATE_CHOP,  NO_ADDITIONAL_EFFECT,        40, FIGHTING,     100, 25 ; high crit ratio
-	move DOUBLESLAP,   TWO_TO_FIVE_ATTACKS_EFFECT,  15, NORMAL,        85, 10
+	move DOUBLESLAP,   TWO_TO_FIVE_ATTACKS_EFFECT,  15, NORMAL,        80, 10
 	move COMET_PUNCH,  NO_ADDITIONAL_EFFECT,        48, FIGHTING,     100, 15 ; priority move
 	move MEGA_PUNCH,   MEGA_PUNCH_EFFECT,          80,  FIGHTING,     100, 20
 	move PAY_DAY,      PAY_DAY_EFFECT,              48, NORMAL,       100, 20
@@ -31,9 +32,9 @@ Moves:
 	move CUT,          NO_ADDITIONAL_EFFECT,        56, BUG,          100, 30
 	move GUST,         NO_ADDITIONAL_EFFECT,        32, FLYING,       100, 35
 	move WING_ATTACK,  NO_ADDITIONAL_EFFECT,        40, FLYING,       100, 35 ; priority move
-	move WHIRLWIND,    CONFUSION_BIG_SIDE_EFFECT,  88,  FLYING,        85, 10
+	move WHIRLWIND,    CONFUSION_BIG_SIDE_EFFECT,  88,  FLYING,        80, 10
 	move FLY,          FLY_EFFECT,                  72, FLYING,       100, 15
-	move BIND,         TRAPPING_EFFECT,             20, ROCK,          85, 15
+	move BIND,         TRAPPING_EFFECT,             20, ROCK,          80, 15
 	move SLAM,         NO_ADDITIONAL_EFFECT,        64, POISON,       100, 20 ; -> FILTHY SLAM
 	move VINE_WHIP,    NO_ADDITIONAL_EFFECT,        32, GRASS,        100, 15
 	move STOMP,        FLINCH_SIDE_EFFECT2,         52, NORMAL,       100, 20
@@ -48,7 +49,7 @@ Moves:
 	move HORN_DRILL,   OHKO_EFFECT,                  1, NORMAL,       100,  1
 	move TACKLE,       NO_ADDITIONAL_EFFECT,        28, NORMAL,       100, 35
 	move BODY_SLAM,    PARALYZE_SIDE_EFFECT2,       68, NORMAL,       100, 15
-	move WRAP,         TRAPPING_EFFECT,             18, NORMAL,        85, 15
+	move WRAP,         TRAPPING_EFFECT,             18, NORMAL,        80, 15
 	move TAKE_DOWN,    HEAT_RUSH_EFFECT,            60, FIRE,         100, 20 ; -> HEAT RUSH
 	move THRASH,       THRASH_PETAL_DANCE_EFFECT,   72, NORMAL,       100, 20
 	move DOUBLE_EDGE,  RECOIL_EFFECT,          	   96,  NORMAL,       100, 10
@@ -60,23 +61,23 @@ Moves:
 	move BITE,         FLINCH_SIDE_EFFECT1,         48, NORMAL,       100, 25
 	move GROWL,        ATTACK_DOWN1_EFFECT,          0, NORMAL,       100, 40
 	move ROAR,         ATTACK_DOWN_SIDE_EFFECT,     32, DRAGON,       100, 20
-	move SING,         SLEEP_EFFECT,                 0, NORMAL,        55, 15
-	move SUPERSONIC,   CONFUSION_EFFECT,             0, NORMAL,        55, 20
+	move SING,         SLEEP_EFFECT,                 0, NORMAL,        50, 15
+	move SUPERSONIC,   CONFUSION_EFFECT,             0, NORMAL,        50, 20
 	move SONICBOOM,    FLINCH_SIDE_EFFECT1,         40, GHOST,        100, 15 ; priority move
-	move DISABLE,      DISABLE_EFFECT,               0, NORMAL,        85, 20
+	move DISABLE,      DISABLE_EFFECT,               0, NORMAL,        80, 20
 	move ACID,         ACID_SIDE_EFFECT,            40, POISON,       100, 30
 	move EMBER,        BURN_SIDE_EFFECT1,           32, FIRE,         100, 25
 	move FLAMETHROWER, BURN_SIDE_EFFECT1,           76, FIRE,         100, 15
 	move MIST,         MIST_EFFECT,                  0, ICE,          100, 30
 	move WATER_GUN,    NO_ADDITIONAL_EFFECT,        32, WATER,        100, 25
-	move HYDRO_PUMP,   NO_ADDITIONAL_EFFECT,       96,  WATER,         90,  5
+	move HYDRO_PUMP,   NO_ADDITIONAL_EFFECT,       96,  WATER,         85,  5
 	move SURF,         NO_ADDITIONAL_EFFECT,        76, WATER,        100, 15
 	move ICE_BEAM,     FREEZE_SIDE_EFFECT1,         76, ICE,          100, 10
 	move BLIZZARD,     FREEZE_SIDE_EFFECT1,        96,  ICE,           90,  5
 	move PSYBEAM,      CONFUSION_SIDE_EFFECT,       52, PSYCHIC_TYPE, 100, 20
 	move BUBBLEBEAM,   SPEED_DOWN_SIDE_EFFECT,      52, WATER,        100, 20
 	move AURORA_BEAM,  ATTACK_DOWN_SIDE_EFFECT,     52, ICE,          100, 20
-	move HYPER_BEAM,   HYPER_BEAM_EFFECT,          120, NORMAL,        90,  5
+	move HYPER_BEAM,   HYPER_BEAM_EFFECT,          120, NORMAL,        85,  5
 	move PECK,         NO_ADDITIONAL_EFFECT,        28, FLYING,       100, 35
 	move DRILL_PECK,   FLINCH_SIDE_EFFECT2,         64, FLYING,       100, 20
 	move SUBMISSION,   ATTACK_UP_SIDE_EFFECT,       48, FIGHTING,     100, 10
@@ -90,22 +91,22 @@ Moves:
 	move GROWTH,       GROWTH_EFFECT,                0, GRASS,        100, 10 
 	move RAZOR_LEAF,   NO_ADDITIONAL_EFFECT,        44, GRASS,        100, 25 ; high crit ratio
 	move SOLARBEAM,    BURN_SIDE_EFFECT1,          88,  GRASS,        100, 10
-	move POISONPOWDER, POISON_EFFECT,                0, POISON,        75, 35
-	move STUN_SPORE,   PARALYZE_EFFECT,              0, GRASS,         75, 30
-	move SLEEP_POWDER, SLEEP_EFFECT,                 0, GRASS,         75, 15
+	move POISONPOWDER, POISON_EFFECT,                0, POISON,        70, 35
+	move STUN_SPORE,   PARALYZE_EFFECT,              0, GRASS,         70, 30
+	move SLEEP_POWDER, SLEEP_EFFECT,                 0, GRASS,         70, 15
 	move PETAL_DANCE,  THRASH_PETAL_DANCE_EFFECT,  96,  GRASS,        100, 20
 	move STRING_SHOT,  SPEED_DOWN1_EFFECT,           0, BUG,           95, 40
 	move DRAGON_RAGE,  NO_ADDITIONAL_EFFECT,        64, DRAGON,       100, 20
-	move FIRE_SPIN,    TRAPPING_EFFECT,             20, FIRE,          85, 15
+	move FIRE_SPIN,    TRAPPING_EFFECT,             20, FIRE,          80, 15
 	move THUNDERSHOCK, PARALYZE_SIDE_EFFECT1,       32, ELECTRIC,     100, 30
 	move THUNDERBOLT,  PARALYZE_SIDE_EFFECT1,       76, ELECTRIC,     100, 15
 	move THUNDER_WAVE, PARALYZE_EFFECT,              0, ELECTRIC,     100, 20
-	move THUNDER,      PARALYZE_SIDE_EFFECT1,      96,  ELECTRIC,      90, 10
+	move THUNDER,      PARALYZE_SIDE_EFFECT1,      96,  ELECTRIC,      85, 10
 	move ROCK_THROW,   NO_ADDITIONAL_EFFECT,        40, ROCK,         100, 15
 	move EARTHQUAKE,   NO_ADDITIONAL_EFFECT,       80,  GROUND,       100, 10
 	move FISSURE,      OHKO_EFFECT,                  1, GROUND,       100,  1
 	move DIG,          CHARGE_EFFECT,               64, GROUND,       100, 10
-	move TOXIC,        POISON_EFFECT,                0, POISON,        90, 10
+	move TOXIC,        POISON_EFFECT,                0, POISON,        85, 10
 	move CONFUSION,    CONFUSION_SIDE_EFFECT,       40, PSYCHIC_TYPE, 100, 25
 	move PSYCHIC_M,    SPECIAL_DOWN_SIDE_EFFECT,    72, PSYCHIC_TYPE, 100, 10
 	move HYPNOSIS,     SLEEP_EFFECT,                 0, PSYCHIC_TYPE,  60, 20
@@ -141,9 +142,9 @@ Moves:
 	move BONE_CLUB,    FLINCH_SIDE_EFFECT1,         52, GROUND,       100, 20
 	move FIRE_BLAST,   BURN_SIDE_EFFECT2,          96,  FIRE,          85,  5
 	move WATERFALL,    FLINCH_SIDE_EFFECT2,         64, WATER,        100, 15
-	move CLAMP,        TRAPPING_EFFECT,             20, WATER,         85, 15
+	move CLAMP,        TRAPPING_EFFECT,             20, WATER,         80, 15
 	move SWIFT,        SWIFT_EFFECT,                48, ICE,          100, 20 ; priority move
-	move SKULL_BASH,   JUMP_KICK_EFFECT,           80,  ROCK,          90, 10
+	move SKULL_BASH,   JUMP_KICK_EFFECT,           80,  ROCK,          85, 10
 	move SPIKE_CANNON, TWO_OR_THREE_ATTACKS_EFFECT, 34, ROCK,         100, 10
 	move CONSTRICT,    SIPHON_SNAG_EFFECT,          60, ELECTRIC,     100, 20 ; -> SIPHON SNAG
 	move AMNESIA,      SPECIAL_UP2_EFFECT,           0, PSYCHIC_TYPE, 100, 20 
@@ -155,7 +156,7 @@ Moves:
 	move POISON_GAS,   POISON_SIDE_EFFECT1,         48, POISON,       100, 20 ; high critical hit ratio
 	move BARRAGE,      ATTACK_TWICE_EFFECT,         32, GHOST,        100, 20
 	move LEECH_LIFE,   DRAIN_HP_EFFECT,             56, BUG,          100, 15
-	move LOVELY_KISS,  SLEEP_EFFECT,                 0, PSYCHIC_TYPE,  75, 10
+	move LOVELY_KISS,  SLEEP_EFFECT,                 0, PSYCHIC_TYPE,  70, 10
 	move SKY_ATTACK,   RECOIL_EFFECT,          	   104, FLYING,       100, 10
 	move TRANSFORM,    TRANSFORM_EFFECT,             0, NORMAL,       100, 10 ; priority move
 	move BUBBLE,       SPEED_DOWN_SIDE_EFFECT,      16, WATER,        100, 30
@@ -171,7 +172,7 @@ Moves:
 	move BONEMERANG,   BONEMERANG_EFFECT,           48, BONEMERANG_TYPE, 95, 10 ; hits twice, 30% chance to lower speed of opponent, can hit flying opponents
 	move REST,         HEAL_EFFECT,                  0, PSYCHIC_TYPE, 100, 10
 	move ROCK_SLIDE,   FLINCH_SIDE_EFFECT1,         64, ROCK,         100, 10
-	move HYPER_FANG,   FLINCH_SIDE_EFFECT1,         64, NORMAL,        90, 15
+	move HYPER_FANG,   FLINCH_SIDE_EFFECT1,         64, NORMAL,        85, 15
 	move SHARPEN,      ATTACK_ACCURACY_UP1_EFFECT,   0, NORMAL,       100, 30 
 	move CONVERSION,   CONVERSION_EFFECT,            0, TRI,          100,  5 ; Two modes, defense mode halves damage. Attack mode uses an attack that is super effective on the opponent.
 	move TRI_ATTACK,   TRI_ATTACK_EFFECT,           72, TRI,          100, 10 ; 10% chance each of freeze/burn/paralysis, uses SPECIAL stat, NORMAL pokemon get STAB.
