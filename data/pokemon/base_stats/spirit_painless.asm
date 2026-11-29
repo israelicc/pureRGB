@@ -10,7 +10,7 @@
 	INCBIN "gfx/battle/spirit_painless.pic", 0, 1 ; sprite dimensions
 	dw PainlessPicFront, WigglytuffPicBackSW
 
-	db EXPLOSION, NO_MOVE, HI_JUMP_KICK, DOUBLE_EDGE ; level 1 learnset
+	db EXPLOSION, SELFDESTRUCT, HI_JUMP_KICK, DOUBLE_EDGE ; level 1 learnset ; PureRGBnote: REVERTED: SelfDestruct restored at level 1
 	db GROWTH_FAST ; growth rate
 
 	; tm/hm learnset

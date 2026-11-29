@@ -629,7 +629,7 @@ TangelaEvosMoves:
 	db 38, RAZOR_LEAF
 	db 44, SPORE
 	db 49, DREAM_EATER
-	db 50, EXPLOSION
+	db 50, SELFDESTRUCT
 	db 0
 
 NothingEvosMoves:
@@ -654,7 +654,7 @@ OnixEvosMoves:
 	db 39, EARTHQUAKE
 	db 42, SPIKE_CANNON
 	db 45, WITHDRAW
-	db 50, EXPLOSION
+	db 50, SELFDESTRUCT
 	db 0
 
 
@@ -722,7 +722,7 @@ GolemEvosMoves:
 	db 13, FURY_SWIPES ; DUST CLAW
 	db 16, ROCK_THROW
 	db 19, DEFENSE_CURL
-	db 21, EXPLOSION
+	db 21, SELFDESTRUCT
 	db 28, ROCK_SLIDE
 	db 31, BARRAGE
 	db 34, GLARE
@@ -957,7 +957,7 @@ MagnetonEvosMoves:
 	db 38, CLAMP
 	db 43, CONVERSION
 	db 47, THUNDER
-	db 50, EXPLOSION
+	db 50, SELFDESTRUCT
 	db 0
 
 KoffingEvosMoves: ; same learnset as weezing below
@@ -972,7 +972,7 @@ WeezingEvosMoves:
 	db 26, HEADBUTT
 	db 30, SLUDGE
 	db 33, HAZE
-	db 36, EXPLOSION
+	db 36, SELFDESTRUCT
 	db 42, GROWTH
 	db 46, POISON_GAS
 	db 49, EGG_BOMB
@@ -1661,7 +1661,7 @@ ElectrodeEvosMoves:
 	db 24, THUNDER_WAVE
 	db 28, SCREECH
 	db 31, THUNDERBOLT
-	db 35, EXPLOSION
+	db 35, SELFDESTRUCT
 	db 39, REFLECT
 	db 42, SWIFT
 	db 48, EGG_BOMB
@@ -1862,7 +1862,7 @@ GeodudeEvosMoves:
 	db 13, FURY_SWIPES ; DUST CLAW
 	db 16, ROCK_THROW
 	db 19, DEFENSE_CURL
-	db 21, EXPLOSION
+	db 21, SELFDESTRUCT
 	db 28, ROCK_SLIDE
 	db 31, BARRAGE
 	db 34, GLARE
@@ -1882,7 +1882,7 @@ PorygonEvosMoves:
 	db 28, RECOVER
 	db 35, CONVERSION
 	db 42, PSYCHIC_M
-	db 50, EXPLOSION
+	db 50, SELFDESTRUCT
 	db 0
 
 AerodactylEvosMoves:
@@ -2025,7 +2025,7 @@ BellsproutEvosMoves:
 	db 35, RAZOR_LEAF
 	db 42, VICEGRIP
 	db 48, EGG_BOMB
-	db 49, EXPLOSION
+	db 49, SELFDESTRUCT
 	db 50, GROWTH
 	db 0
 
@@ -2044,6 +2044,6 @@ VictreebelEvosMoves:
 	db 35, RAZOR_LEAF
 	db 42, VICEGRIP
 	db 48, EGG_BOMB
-	db 49, EXPLOSION
+	db 49, SELFDESTRUCT
 	db 50, GROWTH
 	db 0
