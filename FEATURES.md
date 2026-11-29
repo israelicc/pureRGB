@@ -523,7 +523,7 @@ The fifth page contains some additional options.
 ## Pokemon type changes
 These changes were all made to make the pokemon more fun to use / more unique from similar pokemon / less bad.
 As soon as you have your first badge (Boulderbadge) from Pewter City, there is an NPC in a house in indigo plateau route 23 past the first guard who can customize which pokemon use new types or their original types if you don't like these changes. However I would recommend keeping at least some of them turned on because they are pretty fun to use and the game and the pokemon's movesets are kind of balanced around them.
-- Vulpix/Ninetales are Fire/Ghost
+- Vulpix/Ninetales are Fire/Psychic
 - Golduck is Water/Psychic
 - Seadra is Water/Dragon
 - Cubone/Marowak are Ground/Ghost
@@ -543,7 +543,8 @@ As soon as you have your first badge (Boulderbadge) from Pewter City, there is a
 - Bulbasaur/Ivysaur/Venusaur are Grass/Rock
 - Charmander/Charmeleon/Charizard are Fire/Dragon
 - Squirtle/Wartortle/Blastoise are Water/Ground
-- Weezing is Poison/Fire
+- Seel is Ice/Dragon
+- Dewgong is Ice/Dragon
 - Gyarados is Water/Dragon
 - Primeape is Fighting/Ghost
 - Machamp is Normal/Fighting

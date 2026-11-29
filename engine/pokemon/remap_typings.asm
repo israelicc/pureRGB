@@ -33,7 +33,6 @@ db CHARIZARD, FIRE, FLYING
 db SQUIRTLE, WATER, WATER
 db WARTORTLE, WATER, WATER
 db BLASTOISE, WATER, WATER
-db WEEZING, POISON, POISON
 db GYARADOS, WATER, FLYING
 db PRIMEAPE, FIGHTING, FIGHTING
 db MACHAMP, FIGHTING, FIGHTING
@@ -51,6 +50,8 @@ db MAGMAR, FIRE, FIRE
 db VENOMOTH, BUG, POISON
 db VULPIX, FIRE, FIRE
 db CUBONE, GROUND, GROUND
+db SEEL, WATER, WATER ; PureRGBnote: CHANGED: added original Water/Water typing; restorable via Type Guy
+db DEWGONG, WATER, ICE ; PureRGBnote: CHANGED: added original Water/Ice typing; restorable via Type Guy
 db -1
 
 ; input: de = address of original typings in wram to be remapped

@@ -21,7 +21,7 @@ This is a purist's enhancement of Pokemon Red/Blue/Green. The goal is to enhance
 - Front sprites were updated to be just about the best set of sprites from Red/Green/Blue/Spaceworld 1997 overall.
 - All 151 pokemon are obtainable in all versions of this hack.
 - HMs are deletable anytime you like and new code to prevent softlocks by deleting them was introduced.
-- Some pokemon have additional types, for example, Ninetales is now FIRE/GHOST instead of FIRE. If you don't like specific type changes, you can change any specific pokemon or all of them back to normal type-wise at an NPC in indigo plateau route 23.
+- Some pokemon have additional types, for example, Ninetales is now FIRE/PSYCHIC instead of FIRE. If you don't like specific type changes, you can change any specific pokemon or all of them back to normal type-wise at an NPC in indigo plateau route 23.
 - [Many small quality-of-life tweaks and bugfixes](https://github.com/Vortyne/pureRGB/blob/master/FEATURES.md#quality-of-life-enhancements) were made. 
 - Game bugs that can be used to your own advantage (like the leech seed/toxic bug, the hyper beam no recharge on faint bug, etc.) are unchanged, because they are quirks of the battle engine that you can use as your own tool. 
 - Mew is under the truck as expected!

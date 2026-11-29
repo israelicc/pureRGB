@@ -3,7 +3,7 @@
 	db  90,  70,  80,  90,  95
 	;   hp  atk  def  spd  spc
 
-	db WATER, ICE ; type
+	db ICE, DRAGON ; type ; PureRGBnote: CHANGED: typing changed to Ice/Dragon; original Water/Ice restorable via Type Guy
 	db 75 ; catch rate
 	db 176 ; base exp
 
