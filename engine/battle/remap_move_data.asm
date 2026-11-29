@@ -101,7 +101,7 @@ RemappableMoves::
 	db DIZZY_PUNCH, KANGASKHAN, 104, 0
 	db LICK, LICKITUNG, 56, 0
 	db SPIKE_CANNON, OMASTAR, 56, 0
-	db FIRE_BLAST, CHARIZARD, 110, 95 percent ; PureRGBnote: CHANGED: signature FIRE BLAST moved from ARCANINE to CHARIZARD (110 power, 95% accuracy)
+	db FIRE_BLAST, CHARIZARD, 100, 95 percent ; PureRGBnote: CHANGED: signature FIRE BLAST moved from ARCANINE to CHARIZARD (110 power, 95% accuracy)
 	db BLIZZARD, DEWGONG, -1, 100 percent
 	db PSYBEAM, GOLDUCK, 84, 0
 	db HYDRO_PUMP, BLASTOISE, 100, 95 percent ; PureRGBnote: ADDED: signature HYDRO PUMP for BLASTOISE (110 power, 95% accuracy)
