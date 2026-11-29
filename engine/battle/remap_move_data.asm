@@ -104,9 +104,9 @@ RemappableMoves::
 	db FIRE_BLAST, CHARIZARD, 110, 95 percent ; PureRGBnote: CHANGED: signature FIRE BLAST moved from ARCANINE to CHARIZARD (110 power, 95% accuracy)
 	db BLIZZARD, DEWGONG, -1, 100 percent
 	db PSYBEAM, GOLDUCK, 84, 0
-	db HYDRO_PUMP, BLASTOISE, 110, 95 percent ; PureRGBnote: ADDED: signature HYDRO PUMP for BLASTOISE (110 power, 95% accuracy)
-	db SOLARBEAM, VENUSAUR, 110, 95 percent ; PureRGBnote: ADDED: signature SOLARBEAM for VENUSAUR (110 power, 95% accuracy)
-	db POUND, ARCANINE, 110, 95 percent ; PureRGBnote: ADDED: signature EXTREMESPEED for ARCANINE (110 power, 95% accuracy)
+	db HYDRO_PUMP, BLASTOISE, 100, 95 percent ; PureRGBnote: ADDED: signature HYDRO PUMP for BLASTOISE (110 power, 95% accuracy)
+	db SOLARBEAM, VENUSAUR, 100, 95 percent ; PureRGBnote: ADDED: signature SOLARBEAM for VENUSAUR (110 power, 95% accuracy)
+	db POUND, ARCANINE, 100, 95 percent ; PureRGBnote: ADDED: signature EXTREMESPEED for ARCANINE (110 power, 95% accuracy)
 	db STRING_SHOT, BUTTERFREE, 80, 0 ; PureRGBnote: ADDED: signature STRING SHOT for BUTTERFREE (80 power)
 	db -1
 
