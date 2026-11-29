@@ -10,7 +10,7 @@
 	INCBIN "gfx/pokemon/front/bellsprout.pic", 0, 1 ; sprite dimensions
 	dw BellsproutPicFront, BellsproutPicBackSW
 
-	db VINE_WHIP, NO_MOVE, NO_MOVE, NO_MOVE ; level 1 learnset
+	db ROAR, LIGHT_SCREEN, NO_MOVE, NO_MOVE ; level 1 learnset ; PureRGBnote: CHANGED: starter pattern; Roar avoids 4x Grass vs Water/Ground
 	db GROWTH_MEDIUM_SLOW ; growth rate
 
 	; tm/hm learnset

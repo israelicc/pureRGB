@@ -23,6 +23,10 @@ PriorityMoves:
 	db LEER
 	db GROWL
 	db STRING_SHOT
+	db SELFDESTRUCT
+	db EXPLOSION
+	db HAZE
+	db MIST
 	db -1 ; end
 
 FarCheckPriority:

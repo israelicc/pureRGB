@@ -10,8 +10,8 @@
 	INCBIN "gfx/pokemon/front/weezing.pic", 0, 1 ; sprite dimensions
 	dw WeezingPicFront, WeezingPicBackSW
 
-	db TACKLE, SMOG, NO_MOVE, NO_MOVE ; level 1 learnset
-	db GROWTH_MEDIUM_FAST ; growth rate
+	db SMOG, LEER, NO_MOVE, NO_MOVE ; level 1 learnset ; PureRGBnote: CHANGED: starter pattern damage + weak status
+	db GROWTH_MEDIUM_SLOW ; growth rate ; PureRGBnote: CHANGED: aligned with starter growth rate
 
 	; tm/hm learnset
 	tmhm \

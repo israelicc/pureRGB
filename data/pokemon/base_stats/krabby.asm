@@ -10,7 +10,7 @@
 	INCBIN "gfx/pokemon/front/krabby.pic", 0, 1 ; sprite dimensions
 	dw KrabbyPicFront, KrabbyPicBackSW
 
-	db CRABHAMMER, NO_MOVE, NO_MOVE, NO_MOVE ; level 1 learnset
+	db TACKLE, LEER, NO_MOVE, NO_MOVE ; level 1 learnset ; PureRGBnote: CHANGED: starter pattern damage + weak status
 	db GROWTH_MEDIUM_SLOW ; growth rate
 
 	; tm/hm learnset

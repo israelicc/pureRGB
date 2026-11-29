@@ -966,17 +966,17 @@ KoffingEvosMoves: ; same learnset as weezing below
 WeezingEvosMoves:
 	db 0
 ; Learnset
-	db 13, BARRAGE
-	db 17, ROAR
-	db 24, ACID
-	db 26, HEADBUTT
-	db 30, SLUDGE
+	db 6, EMBER
+	db 10, ACID
+	db 13, POISON_GAS
+	db 17, TAKE_DOWN ; HEAT RUSH
+	db 22, SLAM ; FILTHY SLAM
+	db 26, FLAMETHROWER
+	db 30, EGG_BOMB
 	db 33, HAZE
 	db 36, SELFDESTRUCT
 	db 42, GROWTH
-	db 46, POISON_GAS
-	db 49, EGG_BOMB
-	db 50, EXPLOSION
+	db 46, SUBSTITUTE
 	db 0
 
 MankeyEvosMoves:
@@ -1209,16 +1209,19 @@ KrabbyEvosMoves: ; same learnset as kingler below
 KinglerEvosMoves:
 	db 0
 ; Learnset
-	db 14, FURY_SWIPES ; DUST CLAW
-	db 17, KARATE_CHOP
-	db 19, VICEGRIP
-	db 22, GUILLOTINE
-	db 26, AGILITY
-	db 30, SLASH
-	db 35, SLAM ; FILTHY SLAM
-	db 39, FURY_ATTACK
-	db 44, EARTHQUAKE
-	db 50, SPIKE_CANNON
+	db 6, FURY_SWIPES ; DUST CLAW
+	db 9, GUILLOTINE
+	db 12, GLARE
+	db 13, ROCK_THROW
+	db 14, BUBBLEBEAM
+	db 17, AGILITY
+	db 19, SLASH
+	db 22, VICEGRIP
+	db 26, DIG
+	db 29, ROCK_SLIDE
+	db 32, CRABHAMMER
+	db 38, EARTHQUAKE
+	db 50, SWORDS_DANCE
 	db 0
 
 VulpixEvosMoves: ; same learnset as ninetales below
@@ -2016,15 +2019,16 @@ BellsproutEvosMoves:
 	db EVOLVE_LEVEL, 21, WEEPINBELL
 	db 0
 ; Learnset
-	db 13, WRAP
-	db 15, POISONPOWDER
+	db 6, VINE_WHIP
+	db 10, LEECH_SEED
+	db 13, STUN_SPORE
 	db 17, ACID
-	db 19, STUN_SPORE
-	db 22, SLEEP_POWDER
-	db 29, SLAM ; FILTHY SLAM
-	db 35, RAZOR_LEAF
-	db 42, VICEGRIP
-	db 48, EGG_BOMB
+	db 21, RAZOR_LEAF
+	db 24, MEGA_DRAIN
+	db 29, VICEGRIP
+	db 35, SLAM ; FILTHY SLAM
+	db 42, EGG_BOMB
+	db 46, AMNESIA
 	db 49, SELFDESTRUCT
 	db 50, GROWTH
 	db 0
@@ -2035,15 +2039,16 @@ WeepinbellEvosMoves: ; same learnset as victreebel below
 VictreebelEvosMoves:
 	db 0
 ; Learnset
-	db 13, WRAP
-	db 15, POISONPOWDER
+	db 6, VINE_WHIP
+	db 10, LEECH_SEED
+	db 13, STUN_SPORE
 	db 17, ACID
-	db 19, STUN_SPORE
-	db 21, SLEEP_POWDER
-	db 29, SLAM ; FILTHY SLAM
-	db 35, RAZOR_LEAF
-	db 42, VICEGRIP
-	db 48, EGG_BOMB
+	db 21, RAZOR_LEAF
+	db 24, MEGA_DRAIN
+	db 29, VICEGRIP
+	db 35, SLAM ; FILTHY SLAM
+	db 42, EGG_BOMB
+	db 46, AMNESIA
 	db 49, SELFDESTRUCT
 	db 50, GROWTH
 	db 0
