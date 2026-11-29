@@ -3,7 +3,7 @@
 	db  40,  65,  95,  35,  60
 	;   hp  atk  def  spd  spc
 
-	db POISON, POISON ; type
+	db POISON, FIRE ; type ; PureRGBnote: CHANGED: typing changed to Poison/Fire; original Poison/Poison restorable via Type Guy
 	db 190 ; catch rate
 	db 114 ; base exp
 

@@ -543,6 +543,8 @@ As soon as you have your first badge (Boulderbadge) from Pewter City, there is a
 - Bulbasaur/Ivysaur/Venusaur are Grass/Rock
 - Charmander/Charmeleon/Charizard are Fire/Dragon
 - Squirtle/Wartortle/Blastoise are Water/Ground
+- Weezing is Poison/Fire
+- Koffing is Poison/Fire
 - Seel is Ice/Dragon
 - Dewgong is Ice/Dragon
 - Gyarados is Water/Dragon

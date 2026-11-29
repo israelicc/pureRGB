@@ -251,7 +251,7 @@ TypeGuysHouseTypeGuyText:
 	text_far_end _TypeGuysHouseTypeGuyFineText
 
 PokemonTypeGuyList::
-	db 51 ; PureRGBnote: CHANGED: expanded list from 50 to 51 entries; originals restorable via Type Guy
+	db 53 ; PureRGBnote: CHANGED: expanded list to 53 entries; originals restorable via Type Guy
 	db BUTTERFREE
 	db FEAROW
 	db SANDSHREW
@@ -284,6 +284,7 @@ PokemonTypeGuyList::
 	db SQUIRTLE
 	db WARTORTLE
 	db BLASTOISE
+	db WEEZING
 	db GYARADOS
 	db PRIMEAPE
 	db MACHAMP
@@ -301,6 +302,7 @@ PokemonTypeGuyList::
 	db VENOMOTH
 	db VULPIX
 	db CUBONE
+	db KOFFING ; PureRGBnote: CHANGED: added Koffing (original Poison/Poison restorable via Type Guy)
 	db SEEL ; PureRGBnote: CHANGED: added Seel (original Water/Water restorable via Type Guy)
 	db DEWGONG ; PureRGBnote: CHANGED: added Dewgong (original Water/Ice restorable via Type Guy)
 	db -1
