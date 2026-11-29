@@ -465,9 +465,23 @@ LaprasEvosMoves:
 	db 0
 
 
-GrowlitheEvosMoves: ; same learnset as arcanine below
+GrowlitheEvosMoves:
 ; Evolutions
 	db EVOLVE_ITEM, FIRE_STONE, 1, ARCANINE
+	db 0
+; Learnset
+	db 5, QUICK_ATTACK
+	db 10, LICK
+	db 15, EMBER
+	db 19, KINESIS ; FIREWALL
+	db 23, HYPER_FANG
+	db 28, TAKE_DOWN ; HEAT_RUSH
+	db 31, AGILITY
+	db 36, FLAMETHROWER
+	db 45, SKULL_BASH
+	db 49, BONEMERANG
+	db 0
+
 ArcanineEvosMoves:
 ; Evolutions
 	db 0
@@ -483,6 +497,7 @@ ArcanineEvosMoves:
 	db 45, SKULL_BASH
 	db 49, BONEMERANG
 	db 50, FIRE_BLAST
+	db 50, POUND ; EXTREMESPEED
 	db 0
 
 MewEvosMoves:

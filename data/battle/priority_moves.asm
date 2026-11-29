@@ -3,6 +3,8 @@
 
 PriorityMoves:
 	db QUICK_ATTACK
+; PureRGBnote: CHANGED: EXTREMESPEED (POUND id) joins the priority tier.
+	db POUND ; EXTREMESPEED
 	db COMET_PUNCH
 	db WING_ATTACK
 	db FLASH

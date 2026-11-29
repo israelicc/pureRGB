@@ -16,7 +16,7 @@ ENDM
 Moves:
 ; Characteristics of each move.
 	table_width MOVE_LENGTH
-	move POUND,        NO_ADDITIONAL_EFFECT,        32, NORMAL,       90, 35
+	move POUND,        NO_ADDITIONAL_EFFECT,        72, NORMAL,       90, 10 ; PureRGBnote: CHANGED: POUND renamed to EXTREMESPEED, priority move, signature for ARCANINE
 	move KARATE_CHOP,  NO_ADDITIONAL_EFFECT,        40, FIGHTING,     90, 25 ; high crit ratio
 	move DOUBLESLAP,   TWO_TO_FIVE_ATTACKS_EFFECT,  15, NORMAL,        80, 10
 	move COMET_PUNCH,  NO_ADDITIONAL_EFFECT,        48, FIGHTING,     90, 15 ; priority move

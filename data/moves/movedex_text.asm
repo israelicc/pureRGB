@@ -8,9 +8,9 @@ PrintMovedexText::
 	jp TextCommandProcessor
 
 _PoundDexEntry::
-	text "Pounds the foe"
-	next "with a leg, tail"
-	next "or hand."
+	text "A lightning-fast"
+	next "charge that strikes"
+	next "the foe first."
 	; fall through
 _GenericNoAdditionalEffectText::
 	bage "No additional"
