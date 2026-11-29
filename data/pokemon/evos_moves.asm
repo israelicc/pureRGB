@@ -480,6 +480,7 @@ GrowlitheEvosMoves:
 	db 36, FLAMETHROWER
 	db 45, SKULL_BASH
 	db 49, BONEMERANG
+	db 50, POUND ; PureRGBnote: ADDED: EXTREMESPEED
 	db 0
 
 ArcanineEvosMoves:
@@ -705,6 +706,7 @@ PidgeyEvosMoves:
 	db 32, FURY_ATTACK
 	db 35, GLARE
 	db 41, TAKE_DOWN ; HEAT RUSH
+	db 44, POUND ; PureRGBnote: ADDED: EXTREMESPEED
 	db 48, SKULL_BASH
 	db 49, WHIRLWIND
 	db 50, HYPER_BEAM
@@ -1215,6 +1217,7 @@ PersianEvosMoves:
 	db 25, FURY_ATTACK
 	db 33, MIRROR_MOVE
 	db 45, SKULL_BASH
+	db 47, POUND ; PureRGBnote: ADDED: EXTREMESPEED
 	db 50, SLASH
 	db 0
 
@@ -1728,6 +1731,7 @@ PidgeotEvosMoves:
 	db 32, FURY_ATTACK
 	db 35, GLARE
 	db 43, SLASH
+	db 44, POUND ; PureRGBnote: ADDED: EXTREMESPEED
 	db 48, SKULL_BASH
 	db 49, WHIRLWIND
 	db 50, HYPER_BEAM
@@ -1799,6 +1803,7 @@ RapidashEvosMoves:
 	db 33, TAKE_DOWN ; HEAT RUSH
 	db 36, SWIFT
 	db 40, FURY_ATTACK
+	db 42, POUND ; PureRGBnote: ADDED: EXTREMESPEED
 	db 45, SKULL_BASH
 	db 49, MEGA_KICK
 	db 50, SOLARBEAM
@@ -1818,6 +1823,7 @@ RattataEvosMoves:
 	db 26, RAGE
 	db 31, SKULL_BASH
 	db 34, SUPER_FANG
+	db 37, POUND ; PureRGBnote: ADDED: EXTREMESPEED
 	db 40, MEGA_PUNCH
 	db 0
 
@@ -1833,6 +1839,7 @@ RaticateEvosMoves:
 	db 27, RAGE
 	db 31, SKULL_BASH
 	db 37, SUPER_FANG
+	db 41, POUND ; PureRGBnote: ADDED: EXTREMESPEED
 	db 44, MEGA_PUNCH
 	db 0
 
