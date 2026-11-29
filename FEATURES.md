@@ -509,6 +509,7 @@ The fifth page contains some additional options.
   - SAND-ATTACK doesn't affect GROUND or FLYING-type pokemon. (Allows some counter-play to these moves)
   - TOXIC - 85% accuracy normally, 100% when used by poison pokemon.
   - SCREECH - Still lowers defense by 2 stages, but now has 90% accuracy, and also causes an effect "Echoing screeches" which will wake up any sleeping pokemon, and prevent sleep moves from being used. Echoing screeches will last for the whole battle! The move is used automatically if a pokemon that has it in their move list is attempted to be put to sleep by the opponent. Say NO to sleep moves if you want!
+  - STRING SHOT - 40 base power, BUG type, always gets past the accuracy roll and always lowers the foe's SPEED by 1 stage if it hits. MIST, FLY, DIG and Substitute still block it.
   - FIRE BLAST and HYDRO PUMP now have 10 PP (up from 5).
 - Some pokemon get SIGNATURE MOVES! This means they do more damage or get better accuracy with specific moves. For example, if ARBOK uses ACID, its power will be 100 instead of 50. An NPC in Saffron City can tell you which pokemon get signature moves and what the bonuses are to those moves. You can disable signature moves by turning off the MOVEMYSTIC option in the WORLD OPTIONS.
 - BLASTOISE has a signature HYDRO PUMP: 110 base power and 95% accuracy. Signature bonuses are exempt from the 90% accuracy cap.
@@ -516,6 +517,7 @@ The fifth page contains some additional options.
 - HYPNO has a signature HYPNOSIS: 90% accuracy.
 - CHARIZARD has a signature FIRE BLAST: 110 base power and 95% accuracy.
 - VENUSAUR has a signature SOLARBEAM: 110 base power and 95% accuracy.
+- BUTTERFREE has a signature STRING SHOT: 80 base power.
 - There are many more tweaks to moves. Check your MOVEDEX in game to see what a move you just saw's effects were, or see the wiki for a link to the complete move list. Be sure to try almost every move and don't write them off. Except for splash. It still does nothing as usual.
 
 ## Pokemon type changes

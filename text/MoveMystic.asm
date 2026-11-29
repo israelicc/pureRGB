@@ -155,6 +155,12 @@ _VenusaurMoveMysticText::
 	cont "bulwark."
 	prompt
 
+_ButterfreeMoveMysticText::
+	text_start
+	line "silken"
+	cont "swiftness."
+	prompt
+
 _MoveMysticMasterOfMoveText::
 	text "It's a master"
 	line "of @"

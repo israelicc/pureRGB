@@ -649,6 +649,7 @@ MoveMysticMonsList:
 	db DRAGONITE, DEX_DRAGONITE
 	db BLASTOISE, DEX_BLASTOISE
 	db VENUSAUR, DEX_VENUSAUR
+	db BUTTERFREE, DEX_BUTTERFREE
 	db -1
 
 MoveMysticMonTextEntries:
@@ -696,3 +697,5 @@ BlastoiseMoveMysticText::
 	text_far_end _BlastoiseMoveMysticText
 VenusaurMoveMysticText::
 	text_far_end _VenusaurMoveMysticText
+ButterfreeMoveMysticText::
+	text_far_end _ButterfreeMoveMysticText

@@ -749,6 +749,14 @@ StatModifierDownEffect:
 ;;;;;;;;;;
 	CheckFlag FLAG_SKIP_NPC_STAT_DOWN_DEBUFF
 	jr nz, .statModifierDownEffect
+	ldh a, [hWhoseTurn]
+	and a
+	ld a, [wPlayerMoveNum]
+	jr z, .checkNpcStatDownMove
+	ld a, [wEnemyMoveNum]
+.checkNpcStatDownMove
+	cp STRING_SHOT
+	jr z, .statModifierDownEffect ; damaging STRING SHOT skips the hardcoded 25% NPC miss
 	; hardcoded 25% miss rate for opponents using stat down effect moves (feature in the original game) 
 	call BattleRandom
 	cp 25 percent + 1 ; chance to miss by in regular battle
@@ -771,6 +779,14 @@ StatModifierDownEffect:
 	sub ATTACK_DOWN_SIDE_EFFECT ; map each stat to 0-3
 	jr .decrementStatMod
 .nonSideEffect ; non-side effects only
+	ldh a, [hWhoseTurn]
+	and a
+	ld a, [wPlayerMoveNum]
+	jr z, .checkStatDownMove
+	ld a, [wEnemyMoveNum]
+.checkStatDownMove
+	cp STRING_SHOT
+	jr z, .skipMoveHitTest
 	CheckFlag FLAG_SKIP_STAT_ANIMATION ; at the moment if we're skipping the stat animation for a stat down effect it means we always want the effect to happen
 	jr nz, .skipMoveHitTest
 	push hl

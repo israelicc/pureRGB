@@ -96,7 +96,7 @@ Moves:
 	move STUN_SPORE,   PARALYZE_EFFECT,              0, GRASS,         70, 30
 	move SLEEP_POWDER, SLEEP_EFFECT,                 0, GRASS,         70, 15
 	move PETAL_DANCE,  THRASH_PETAL_DANCE_EFFECT,  96,  GRASS,        90, 20
-	move STRING_SHOT,  SPEED_DOWN1_EFFECT,           0, BUG,           90, 40
+	move STRING_SHOT,  SPEED_DOWN1_EFFECT,          40, BUG,          100, 40
 	move DRAGON_RAGE,  NO_ADDITIONAL_EFFECT,        64, DRAGON,       90, 20
 	move FIRE_SPIN,    TRAPPING_EFFECT,             20, FIRE,          80, 15
 	move THUNDERSHOCK, PARALYZE_SIDE_EFFECT1,       32, ELECTRIC,     90, 30
